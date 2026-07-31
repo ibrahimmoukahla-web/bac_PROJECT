@@ -1,0 +1,145 @@
+src/
+│
+├── assets/          # الصور، الأيقونات، الخطوط
+│
+├── components/      # المكونات القابلة لإعادة الاستخدام
+│   ├── Navbar/
+│   ├── Button/
+│   ├── Card/
+│   └── Footer/
+│
+├── sections/        # أقسام الصفحات
+│   ├── Hero/
+│   ├── Features/
+│   ├── Statistics/
+│   ├── Pricing/
+│   └── FAQ/
+│
+├── pages/           # الصفحات
+│   ├── Home.jsx
+│   ├── Login.jsx
+│   ├── Register.jsx
+│   ├── Dashboard.jsx
+│   └── Profile.jsx
+│
+├── layouts/         # تخطيطات الصفحات (اختياري)
+│
+├── hooks/           # Custom Hooks
+│
+├── context/         # React Context
+│
+├── services/        # API وطلبات الخادم
+│
+├── utils/           # الدوال المساعدة
+│
+├── styles/          # ملفات CSS العامة
+│
+├── App.jsx
+└── main.jsx
+
+
+
+
+
+App.jsx:
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import Home from "./pages/Home";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Dashboard from "./pages/Dashboard";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
+
+
+
+=======================||TAG SPECIFIQUE||===============
+
+<!-- الهيكل الأساسي -->
+<header></header>   <!-- رأس الصفحة -->
+<nav></nav>         <!-- شريط التنقل -->
+<main></main>       <!-- المحتوى الرئيسي -->
+<section></section> <!-- قسم -->
+<article></article> <!-- بطاقة / مقال / منشور -->
+<aside></aside>     <!-- محتوى جانبي -->
+<footer></footer>   <!-- تذييل الصفحة -->
+
+
+
+
+<!-- العناوين -->
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+
+
+
+<!-- النصوص -->
+<p></p>
+<span></span>
+<div></div>
+
+<!-- الروابط والصور -->
+<a href=""></a>
+<img src="" alt="">
+
+
+<!-- القوائم -->
+<ul>
+  <li></li>
+</ul>
+
+<ol>
+  <li></li>
+</ol>
+
+
+<!-- النماذج -->
+<form action="">
+  <label for=""></label>
+  <input type="text">
+  <textarea></textarea>
+
+  <select>
+    <option></option>
+  </select>
+
+  <button type="submit">إرسال</button>
+</form>
+
+<!-- الوسائط -->
+<video controls></video>
+<audio controls></audio>
+
+<!-- عناصر أخرى -->
+<hr>
+<br>
+/* Container */
+.container {
+  position: absolute; 
+  top: 0px; 
+  left: 0px; 
+  width: 1440px; 
+  height: 65px; 
+  background: #F6F7F999; 
+  border-radius: 0px 0px 0px 0px; 
+  backdrop-filter: blur(8px); 
+  -webkit-backdrop-filter: blur(8px); 
+}

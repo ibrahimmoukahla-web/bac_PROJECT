@@ -1,0 +1,126 @@
+/* graduation-cap */
+.container{
+    background: #F6F7F999;
+   
+}
+.icon {
+
+width: 25px;
+height: 25px;
+color: #F6F7F9FF;
+
+}
+.title {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+/* Container */
+.logo{
+margin-right: 10px;
+padding: 0;
+width: 36px;
+height: 36px;
+background: linear-gradient(135deg, #4F46E5FF 0%, #04B6D4FF 100%);
+border-radius: 9999px;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    /* align-self: flex-end; */
+
+    
+}
+.container >ul>  li {
+    margin: 24px;
+   
+    font-size: 0.875rem;
+}
+.end_container {
+
+   margin-left: auto;
+
+    display: flex;
+    align-items: center; 
+}
+.language {
+    position: relative;
+    display: inline-block;
+    margin-right: 24px;
+    display: flex;
+    align-items: center; 
+}
+.language > ul{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 30px;
+    left:20px;
+    padding: 0;
+    gap: 0px;
+}
+.language > ul > li {
+    margin: 5px;
+    padding: 0;
+    font-size: 0.875rem;
+    color: #F6F7F9FF;
+    background-color: #4F46E5FF;
+    border-radius: 4px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* ======================================= */
+/* Button */
+.login {
+/* position: absolute;
+top: 12px;
+left: 1235px; */
+width: 109px;
+height: 40px;
+padding: 0 12px;
+display: flex;
+align-items: center;
+justify-content: center;
+font-family: Inter;
+font-size: 14px;
+line-height: 22px;
+font-weight: 500;
+color: #F6F7F9FF;
+background: linear-gradient(110.15deg, #4F46E5FF 0%, #04B6D4FF 100%);
+opacity: 1;
+border-radius: 10px;
+border-width: 0px;
+border-color: #4F46E5FF;
+border-style: solid;
+cursor: pointer;
+}
+/* Hover */
+.login:hover {
+color: #F6F7F9FF;
+background: #636AE8FF;
+}
+/* Pressed */
+.login:hover:active {
+color: #F6F7F9FF;
+background: #636AE8FF;
+}
+/* Disabled */
+.login:disabled {
+opacity: 0.4;
+}
+
+/* chevron-down */
+
+/* chevron-down */
