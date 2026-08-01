@@ -1,7 +1,15 @@
 /* graduation-cap */
-.container{
+.navbar .container{
     background: #F6F7F999;
    
+    align-items: center;
+  
+   
+}
+.brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
 }
 .icon {
 
@@ -13,6 +21,7 @@ color: #F6F7F9FF;
 .title {
     font-size: 1.25rem;
     font-weight: 700;
+    
 }
 
 /* Container */
@@ -43,9 +52,18 @@ a {
     
 }
 .container >ul>  li {
-    margin: 24px;
+    margin: 0 24px;
    
     font-size: 0.875rem;
+}
+.container >ul>  li:hover {
+    color: #4F46E5FF;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    scale: 1.05;
+    font-weight: 600;
+   
 }
 .end_container {
 
@@ -69,6 +87,7 @@ a {
     left:20px;
     padding: 0;
     gap: 0px;
+
 }
 .language > ul > li {
     margin: 5px;
@@ -80,6 +99,7 @@ a {
     padding: 8px 12px;
     cursor: pointer;
 }
+
 
 /* ======================================= */
 /* Button */
@@ -121,6 +141,25 @@ background: #636AE8FF;
 opacity: 0.4;
 }
 
+@media (max-width:768px){
+
+
+
+    ul{
+        order:3;
+
+        width:100%;
+        justify-content:center;
+    }
+
+    .end_container{
+        margin-left:0;
+    }
+    .container >ul{
+        margin-bottom:10px;
+    }
+
+}
 /* chevron-down */
 
 /* chevron-down */

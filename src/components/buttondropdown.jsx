@@ -7,13 +7,7 @@ export default function ButtonDropdown() {
     const [isOpen, setIsOpen] = useState(false);
   return (
     <div className="language">
-        <LanguageRoundedIcon style={
-            {
-                width: "25px",
-    height:" 25px",
-    marginRight: "5px"
-            }
-        }/>
+        <LanguageRoundedIcon className="language_icon" />
              <span>EN</span>
    
         <Button variant="text" className="language_button" sx={{

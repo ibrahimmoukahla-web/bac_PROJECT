@@ -1,8 +1,28 @@
 /* Container */
 .container {
-width:80%;
+width: 80%;
 margin: 0 auto;
 margin-top: 0px;
 display: flex;
 align-items: center;
+/* background-color: black; */
 }
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    
+    color: #333;
+    /* line-height: 1.2; */
+
+}
+@media (max-width:768px){
+
+    .container{
+        width:95%;
+        flex-wrap:wrap;
+        row-gap:15px;
+    }
+
+}
+
+
