@@ -1,0 +1,49 @@
+Role: Lead Full-Stack Architect & Senior UI/UX Designer.
+Task: Develop an ultra-modern, scalable, and highly maintainable Educational Web Application named "NexBAC". The platform targets high school students preparing for the Algerian Baccalaureate exam across all academic streams.
+
+1. Architecture & Maintainability (CRITICAL)
+- Modular Design: Build the application using strict component-based architecture (e.g., Next.js/React). Every UI element (buttons, cards, modals) must be a reusable component.
+- Clean Code: Adhere to DRY (Don't Repeat Yourself) and SOLID principles. Use clear, self-documenting variable and function names.
+- Folder Structure: Implement an intuitive directory structure (e.g., /components, /pages or /app, /hooks, /utils, /styles, /assets) to ensure future developers can easily navigate and modify the codebase.
+- State Management: Use a scalable state management solution (Context API, Redux Toolkit, or Zustand) for global states like user session, language preference, and gamification points.
+- Theming & Constants: Centralize all colors, typography, and API endpoints in configuration files (e.g., theme.js or tailwind.config.js) so future design changes require editing only one file.
+
+2. UI/UX Standards & Localization
+- Visual Aesthetic: Clean modern design, neumorphic/glassmorphism hybrid, interactive 3D elements, and smooth Framer Motion transitions. Primary accents: Indigo, Cyan, Emerald, Violet.
+- Localization (i18n): Full support for Arabic (RTL, primary), English (LTR), and French (LTR). Text direction must dynamically switch based on the selected language.
+- Responsiveness: 100% fluid and adaptive layouts for Desktop, Tablet, and Mobile.
+
+3. Core Features & Platform Modules
+A. Global Layout & Footer:
+- Dynamic Header: Brand Logo, Nav Links, Language Switcher, Notifications, Search Bar.
+- Footer: Site map, platform identity, and the exact following social connections:
+  * Lead Developer: https://t.me/rahim_abb
+  * Telegram Channel: http://t.me/winnrouh
+  * TikTok: https://www.tiktok.com/@win_nr00h
+  * Instagram: https://www.instagram.com/winn.roh?igsh=MWljcXM3NXE1b2Nhbg==
+
+B. Onboarding & Customization:
+- Auth integration (Email/Google).
+- Initial setup modal: State, Academic Stream, Current Progress, Daily Study Target.
+- Output: Auto-generated initial revision schedule.
+
+C. Student Dashboard:
+- Real-time live countdown timer to the BAC exam.
+- Personalized welcome banner, visual global progress tracking, and gamification stats (XP, Level 1-100).
+- Subject-by-subject analytics grid.
+
+D. Content & Learning Grid:
+- Lesson Viewer: PDF support, interactive "Mark as Completed" button, common mistakes notes.
+- Exercise Bank: Tiered difficulty, previous BAC exams with step-by-step auto-correction.
+- Library: Advanced filtering for subjects, years, and topics.
+
+E. AI Assistant & Smart Planner:
+- Floating AI Tutor widget on all pages to explain concepts, hint at solutions, and solve problems.
+- Smart drag-and-drop revision schedule generator based on student availability.
+
+F. Community & Gamification:
+- XP point system and leaderboards (Regional/National).
+- Student forum for Q&A, sharing summaries, and peer support.
+
+Output Requirement:
+Provide the complete scaffolding, routing logic, and core component code required to bootstrap "NexBAC". Ensure the code is heavily commented with clear instructions on how to add new features or modify existing ones.

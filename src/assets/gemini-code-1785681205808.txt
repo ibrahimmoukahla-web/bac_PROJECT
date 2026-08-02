@@ -1,0 +1,68 @@
+Role: Lead Full-Stack Architect & Senior UI/UX Designer.
+Task: Develop an ultra-modern, scalable, and highly maintainable Educational Web Application named "NexBAC". The platform targets high school students preparing for the Algerian Baccalaureate exam across all academic streams[cite: 1].
+
+1. Architecture, Tech Stack & Maintainability
+- Frontend: Next.js/React with Tailwind CSS and Framer Motion.
+- Backend Recommendation: Python (FastAPI or Django) for robust data processing, AI integration, and high performance.
+- Database & Cloud: Flexible cloud infrastructure (AWS or Google Cloud) to handle high traffic during exam periods, with Redis caching for fast loading of lessons/videos[cite: 1].
+- Security: High-level data protection and password encryption[cite: 1].
+- Formula Rendering: Must include native support for rendering LaTeX equations (for Mathematics and Physics) across lessons, exercises, and the AI chat.
+
+2. Comprehensive Multilingual System (3 Languages)
+- Full support for Arabic (Primary RTL), English (LTR), and French (LTR)[cite: 1].
+- Auto-switching for layouts, typography, and AI Tutor responses based on active language.
+
+3. Core Platform Modules & Requirements (CRITICAL)
+
+A. Student Onboarding & Customization[cite: 1]:
+- Auth via Email or Google[cite: 1].
+- Form: Name, Wilaya, Stream (Mathematics, Tech Math, Experimental Sciences, Management & Economics, Foreign Languages, Literature & Philosophy)[cite: 1].
+- Questionnaire: Current revision status, available daily study hours[cite: 1].
+- Output: Automatically generate an initial revision schedule[cite: 1].
+
+B. Dashboard (Home & Advanced Stats)[cite: 1]:
+- Personalized welcome message with daily motivation[cite: 1].
+- Live BAC Countdown Timer (Days, Hours, Minutes, Seconds)[cite: 1].
+- Global progress percentage and latest added lessons[cite: 1].
+- Today's schedule & Quick Notifications[cite: 1].
+- Advanced Stats: Subject completion percentages, total study hours (weekly/monthly), average marks of completed exams[cite: 1].
+- Performance Analysis: Strengths and weaknesses tracking[cite: 1].
+- Interactive Charts showing level evolution over months[cite: 1].
+
+C. Educational Content & Library[cite: 1]:
+- Lessons: Text, explanatory videos, images, downloadable PDF summaries, key ideas, common mistakes, and FAQs[cite: 1].
+- "Mark as Completed" button to auto-update progress[cite: 1].
+- Smart Library: Advanced search/filter by subject, unit, year, or external book[cite: 1]. Includes all previous BAC topics with official solutions[cite: 1].
+
+D. Exercises & Mock Exams[cite: 1]:
+- Exercises: Tiered difficulty (Easy, Medium, Hard)[cite: 1].
+- Compare self-solution with detailed model solutions and methodology[cite: 1].
+- Exams: Quarterly mock exams and experimental BAC tests under real exam conditions[cite: 1].
+- Instant correction with mark display, error analysis, and suggested lessons for review[cite: 1].
+
+E. AI Tutor (Smart Assistant)[cite: 1]:
+- Available on all pages to explain concepts (e.g., derivatives), give examples, and suggest videos[cite: 1].
+- Ability to generate new exercises with similar ideas[cite: 1].
+- Feature: Correct handwritten or text-based solutions submitted by the student[cite: 1].
+
+F. Smart Planner & Scheduling[cite: 1]:
+- Student inputs study hours, focus subjects, and rest days[cite: 1].
+- Platform auto-generates a precise daily/weekly schedule (e.g., 08:00 - 10:00 Math, 10:30 - 12:00 Sciences)[cite: 1].
+
+G. Gamification & Community[cite: 1]:
+- Challenges: Weekly goals (e.g., finish 10 lessons, solve 100 exercises, study 30 hours)[cite: 1].
+- XP System: Watch video = 20 XP, Solve exercise = 5 XP, Finish exam = 100 XP[cite: 1].
+- Progression: Level 1 to 100 with achievement badges[cite: 1].
+- Leaderboards: Filterable by Wilaya, Stream, School, or Friends[cite: 1].
+- Community: Safe space for Q&A, sharing summaries, and creating collaborative study groups[cite: 1].
+- Smart Notifications: Reminders for study times, new content, exam dates, and daily motivational messages[cite: 1].
+
+H. Global Footer:
+- Must include the following exact social links:
+  * Lead Developer: https://t.me/rahim_abb
+  * Telegram Channel: http://t.me/winnrouh
+  * TikTok: https://www.tiktok.com/@win_nr00h
+  * Instagram: https://www.instagram.com/winn.roh?igsh=MWljcXM3NXE1b2Nhbg==
+
+Output Requirement:
+Provide the complete scaffolding, detailed folder structure, routing logic, and core functional components to build "NexBAC". Ensure all requirements above are structurally accounted for in the initial boilerplate.

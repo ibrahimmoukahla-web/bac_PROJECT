@@ -112,7 +112,6 @@ export default function Main() {
         <FAQ/>
       <hr style={{ border: 'none', height: '2px', backgroundColor: '#4e46e524' }} />
       <Curve/>
-      <Footer/>
     </div>
   );
 }
