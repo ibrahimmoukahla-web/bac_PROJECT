@@ -1,8 +1,10 @@
 import React from "react";
 import { FaRegCheckCircle } from "react-icons/fa";
 import ImglivePreview from "../../assets/ImglivePreview.png";
+import { useTranslation } from 'react-i18next';
 
 export default function LivePreview() {
+  const { t } = useTranslation();
   return (
     <section id="LivePreview">
       <div
@@ -33,15 +35,15 @@ export default function LivePreview() {
             
             }}
           >
-            Live Preview
+            {t("See the Platform in Action")}
           </div>
-            <h1 style={{lineHeight:"45px"}}>Your Learning Command Center</h1>
-            <p style={{margin:"30px 0"}}>Experience a dashboard designed for focus. Everything you need for your BAC preparation is organized, accessible, and optimized for your success.</p>
+            <h1 style={{lineHeight:"45px"}}>{t("Your Learning Command Center")}</h1>
+            <p style={{margin:"30px 0"}}>{t("Experience a dashboard designed for focus. Everything you need for your BAC preparation is organized, accessible, and optimized for your success.")}</p>
             <ul style={{display:"flex",flexDirection:"column"}}>
-                <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>Daily goal tracking to keep you motivated</li>
-            <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>One-click access to your personalized AI tutor</li>
-            <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>Subject-specific performance breakdowns</li>
-            <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>Mobile-optimized for learning on the go</li>
+                <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>{t("Daily goal tracking to keep you motivated")}</li>
+            <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>{t("One-click access to your personalized AI tutor")}</li>
+            <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>{t("Subject-specific performance breakdowns")}</li>
+            <li style={{color:"black",fontWeight:"545"}}><FaRegCheckCircle className="icon_check"/>{t("Mobile-optimized for learning on the go")}</li>
             </ul>
 
 
@@ -55,57 +57,3 @@ export default function LivePreview() {
   );
 }
 
-// /* Tag */
-// .tag {
-//   position: absolute;
-//   top: 99px;
-//   left: 120px;
-//   width: 106px;
-//   height: 20px;
-//   display: flex;
-//   align-items: center;
-//   justify-content: space-between;
-//   font-family: Inter;
-//   font-size: 12px;
-//   line-height: 20px;
-//   font-weight: 400;
-//   opacity: 1;
-// }
-// /* Tag - Item */
-// .tag .tag-item {
-//   height: 20px;
-//   padding-left: 6px;
-//   padding-right: 6px;
-//   display: flex;
-//   align-items: center;
-//   justify-content: center;
-//   border-radius: 9999px;
-// }
-// .tag .tag-item > * {
-//   padding-left: 2px;
-//   padding-right: 2px;
-// }
-// /* Tag item 1 */
-// .tag .tag-item:nth-child(1) {
-//   font-family: Inter;
-//   font-size: 12px;
-//   line-height: 20px;
-//   font-weight: 600;
-//   background: #04B6D4FF;
-//   border-color: #00000000;
-// }
-// /* Tag item 1 - Pressed */
-// .tag .tag-item:nth-child(1):hover {
-//   color: #FFFFFFFF;
-//   background: #424955FF;
-// }
-// /* Tag item 1 - Pressed */
-// .tag .tag-item:nth-child(1):hover:active {
-//   color: #FFFFFFFF;
-//   background: #323842FF;
-// }
-// /* Tag item 1 - Pressed */
-// .tag .tag-item:nth-child(1):disabled {
-//   color: #FFFFFFFF;
-//   background: #565E6CFF;
-// }

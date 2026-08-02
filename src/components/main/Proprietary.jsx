@@ -6,8 +6,10 @@ import { FaUserGroup } from "react-icons/fa6";
 import { TbWorld } from "react-icons/tb";
 import propImg from "../../assets/propImg.jpg";
 import { MdKeyboardArrowRight } from "react-icons/md";
+import { useTranslation } from 'react-i18next';
 
 export default function Proprietary() {
+  const { t } = useTranslation();
   return (
     <section id="LivePreview">
       <div
@@ -45,26 +47,26 @@ export default function Proprietary() {
             icon={
               <PiLightning style={{ fontSize: "33px", color: "#4F46E5FF " }} />
             }
-            title="Verified Content"
+            title="Instant Feedback"
           >
             {" "}
-            Curated by top Algerian teachers.
+            No more waiting for corrections.
           </CardPropriety>
           <CardPropriety
             icon={
               <FaUserGroup style={{ fontSize: "33px", color: "#4F46E5FF " }} />
             }
-            title="Verified Content"
+            title="Community Support"
           >
             {" "}
-            Curated by top Algerian teachers.
+            Learn with peers across the nation.
           </CardPropriety>
           <CardPropriety
             icon={<TbWorld style={{ fontSize: "33px", color: "#4F46E5FF " }} />}
-            title="Verified Content"
+            title="Multi-Language"
           >
             {" "}
-            Curated by top Algerian teachers.
+            Bilingual learning at your fingertips.
           </CardPropriety>
         </div>
 
@@ -78,11 +80,9 @@ export default function Proprietary() {
             // alignItems: "center",
           }}
         >
-          <h1>Advanced Tech for Real Success</h1>
+          <h1>{t("Advanced Tech for Real Success")}</h1>
           <p style={{ margin: "0px 0 40px 0" }}>
-            We leverage state-of-the-art LLMs trained specifically on
-            educational datasets to ensure accuracy, relevance, and pedagogical
-            quality.
+            {t("We leverage state-of-the-art LLMs trained specifically on educational datasets to ensure accuracy, relevance, and pedagogical quality.")}
           </p>
           <div style={{ display: "flex", alignItems: "center", gap: "10px"}}>
             <img
@@ -92,10 +92,10 @@ export default function Proprietary() {
             />
             <div>
               <h4 style={{ fontSize: "15px", color: "black" , lineHeight:"15px"}}>
-                Proprietary AI Engine
+                {t("Proprietary AI Engine")}
               </h4>
               <p style={{ fontSize: "15px" }}>
-                Tailored for the Algerian BAC curriculum structure.
+                {t("Tailored for the Algerian BAC curriculum structure.")}
               </p>
             </div>
           </div>

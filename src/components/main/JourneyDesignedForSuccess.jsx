@@ -1,9 +1,11 @@
 import React from "react";
 import JourneyDesignedForSuccesss from "../../assets/JourneyDesignedForSuccess.png";
+import { useTranslation } from 'react-i18next';
 
 export default function JourneyDesignedForSuccess() {
+  const { t } = useTranslation();
   return (
-    <section id="JourneyDesignedForSuccess">
+    <section id="how-it-works">
       <div
         className="container"
         style={{
@@ -30,10 +32,9 @@ export default function JourneyDesignedForSuccess() {
         </div>
         <div style={{ minWidth: "40%" }}>
           
-          <h1 style={{ lineHeight: "45px" }}>A Journey Designed for Success</h1>
+          <h1 style={{ lineHeight: "45px" }}>{t("A Journey Designed for Success")}</h1>
           <p style={{ margin: "30px 0" }}>
-            We don't just give you resources; we guide you through a structured
-            path from day one until the final exam.
+            {t("We don't just give you resources; we guide you through a structured path from day one until the final exam.")}
           </p>
 
           {/* ============================================================= */}
@@ -67,7 +68,7 @@ export default function JourneyDesignedForSuccess() {
                 >
                   Assessment
                 </h2>
-                <p>Start with a diagnostic test to map your knowledge.</p>
+                <p>{t("Start with a diagnostic test to map your knowledge.")}</p>
               </div>
 
             </div>
@@ -101,9 +102,9 @@ export default function JourneyDesignedForSuccess() {
                     margin:"0"
                   }}
                 >
-                  Daily Training
+                  {t("Daily Training")}
                 </h2>
-                <p>Focus on specific modules with AI guidance.</p>
+                <p>{t("Focus on specific modules with AI guidance.")}</p>
               </div>
 
             
@@ -137,9 +138,9 @@ export default function JourneyDesignedForSuccess() {
                     margin:"0"
                   }}
                 >
-                  Mastery
+                  {t("Mastery")}
                 </h2>
-                <p>Consolidate learning through deep-dive sessions.</p>
+                <p>{t("Consolidate learning through deep-dive sessions.")}</p>
               </div>
 
             </div>

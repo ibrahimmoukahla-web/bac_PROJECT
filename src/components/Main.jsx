@@ -14,9 +14,12 @@ import IMG_20260801_110214 from "../assets/IMG_20260801_110214.png";
 import women from "../assets/women.png";
 import FAQ from "./main/FAQ";
 import Curve from "./main/Curve";
+import Footer from "./Footer";
+import { useTranslation } from 'react-i18next';
 
 
 export default function Main() {
+  const { t } = useTranslation();
   return (
     <div
     
@@ -52,22 +55,22 @@ export default function Main() {
               }}
         
             >
-              New: AI Tutoring 2.0 is live
+              {t("New: AI Tutoring 2.0 is live")}
             </span>
           </div>
           {/* =========||--end -- New: AI Tutoring 2.0 is live  ||============*/}
 
-          <h1 className="text">Master Your BAC with AI-Driven Excellence</h1>
+          <h1 className="text">{t("Master Your BAC with AI-Driven Excellence")}</h1>
           <p className="description">
-            Personalized learning paths tailored specifically for Algerian students. Achieve your academic dreams with Elevate AI.
+            {t("Personalized learning paths tailored specifically for Algerian students. Achieve your academic dreams with Elevate AI.")}
           </p>
 
           {/*=============||    button container ||================ */}
           <div style={{ display: "flex", gap: "10px" , marginTop:"24px" , marginBottom:"20px"}}>
           <button className="get-started">
-            Get Started Free <ArrowForwardIcon />
+            {t("Get Started Free")} <ArrowForwardIcon />
           </button>
-          <button className="learn-more">Watch Demo</button>
+          <button className="learn-more">{t("See How It Works")}</button>
           </div>
           <div style={{display:"flex",alignItems:"center" }}>
             <div style={{display:"flex", position:"relative", width:"130px" ,height:"60px"}}>
@@ -82,7 +85,7 @@ export default function Main() {
               }} />
 
             </div>
-            <h5><span style={{ fontWeight: "900",color:"black" }}>50k+</span> students already joined</h5>
+            <h5><span style={{ fontWeight: "900",color:"black" }}>50k+</span> {t("students already joined")}</h5>
           </div>
 
         </div>
@@ -109,6 +112,7 @@ export default function Main() {
         <FAQ/>
       <hr style={{ border: 'none', height: '2px', backgroundColor: '#4e46e524' }} />
       <Curve/>
+      <Footer/>
     </div>
   );
 }

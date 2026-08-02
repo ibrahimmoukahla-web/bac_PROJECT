@@ -1,4 +1,28 @@
 /* graduation-cap */
+.navbar{
+
+    position: sticky;
+    top:0;
+    z-index:999;
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(8px);
+
+    transition:all .35s ease;
+padding: 20px 0;
+}
+.navbar.scrolled{
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(14px);
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+ padding: 12px 0;
+}
 .navbar .container{
     background: #F6F7F999;
    
@@ -41,6 +65,28 @@ justify-content: center;
 a {
     text-decoration: none;
     color: inherit;
+    position: relative;
+}
+ .nav-links a:hover{
+
+    color:#4F46E5FF;
+
+    transform:translateX(8px);
+
+}
+.nav-links a:after{
+    
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-4px;
+    width:0;
+    height:2px;
+    background:rgb(36, 25, 255);
+    transition: .35s ;
+}
+.nav-links a:hover::after{
+    width:100%;
 }
  ul {
     list-style: none;
@@ -56,7 +102,7 @@ a {
    
     font-size: 0.875rem;
 }
-.container >ul>  li:hover {
+/* .container >ul>  li:hover {
     color: #4F46E5FF;
     text-decoration: underline;
     cursor: pointer;
@@ -64,7 +110,7 @@ a {
     scale: 1.05;
     font-weight: 600;
    
-}
+} */
 .end_container {
 
    margin-left: auto;
