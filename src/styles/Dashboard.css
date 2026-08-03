@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Dashboardcontainer{
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+    padding:  4px 20px;
+    background-color: #ff0b0b;
+    min-height: 100vh;
+}
+.Dashboardcontainer h1{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.Dashboardcontainer p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}  
+
+.leftSidebar {
+    width: 60px;
+    position: relative;
+    overflow: hidden;
+    background-color: #da1919;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    transition: width 0.3s ease;
+}
+.leftSidebar:hover {
+    width: 250px;
+}
+.mainContent {
+    flex: 1;
+    padding: 20px;
+    background-color: #0fe4e4;
+    height: 100vh;
+
+}
+.rightSidebar{
+    width: 250px;
+    background-color: #f31eb7;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+
+}
+
+/* Button */
+.divleftSidebar {
+/* position:absolute ;
+
+ top: 81px;
+left: 18px;  */
+white-space: nowrap;
+text-overflow: ellipsis;
+width: 210px;
+height: 44px;
+cursor: pointer;
+overflow: hidden;
+padding: 0 12px;
+display: flex;
+align-items: center;
+/* justify-content: center; */
+font-family: Inter;
+font-size: 20px;
+line-height: 22px;
+font-weight: 600;
+color: #F6F7F9FF;
+background: linear-gradient(101.16deg, #4F46E5FF 0%, #04B6D4FF 100%);
+opacity: 1;
+border-radius: 12px;
+border-width: 0px;
+border-color: #4F46E5FF;
+border-style: solid;
+box-shadow: 0px 2px 4px #00000012, 0px 4px 6px #00000012;
+
+gap: 12px;
+}
+
+/* Hover */
+.divleftSidebar:hover {
+color: #F6F7F9FF;
+background: #636AE8FF;
+}
+/* Pressed */
+.divleftSidebar:hover:active {
+color: #F6F7F9FF;
+background: #636AE8FF;
+}
+/* Disabled */
+.divleftSidebar:disabled {
+opacity: 0.4;
+}
+.divleftSidebarTop{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.icon_s{
+ width: 25px;
+  height: 25px;
+color: #F6F7F9FF;
+
+}
+.log-out{
+
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    width: 210px;
+    color:rgb(65, 72, 222) ;
+    background-color: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    height: 50px;
+    border: none;
+    
+    cursor: pointer;
+}
+.log-out:hover{
+    color:red ;
+
+
+}

@@ -1,9 +1,10 @@
-import Navbar from "../components/Navbar";
-import Main from "../components/Main";
+import Navbar from "../componentsHome/Navbar";
+import Main from "../componentsHome/Main";
 import "../styles/styleCommon.css"
-import Footer from "../components/Footer";
+import Footer from "../componentsHome/Footer";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import LogIn from "./LogIn";
+import SignUp from "./SignUp";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
  <Routes>
    <Route path="/" element={<Main/>} />
    <Route path="/login" element={<LogIn/>} />
+   <Route path="/signup" element={<SignUp/>} />
  </Routes>
  </BrowserRouter>
 

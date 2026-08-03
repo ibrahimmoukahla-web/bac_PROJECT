@@ -1,5 +1,5 @@
 import React from 'react'
-import CardStudentStories from "../main/cardStudentStories.jsx"
+import CardStudentStories from "./cardStudentStories.jsx"
 import IMG_20260801_110407 from "../../assets/IMG_20260801_110407.png";
 import IMG_20260801_110214 from "../../assets/IMG_20260801_110214.png";
 import IMG_20260801_1404110 from "../../assets/IMG_20260801_1404110.png";
