@@ -1,0 +1,47 @@
+{
+  "user": {
+    "id": "usr_99",
+    "name": "إبراهيم موكحلة",
+    "email": "ibrahim.dev@example.com",
+    "wilaya": "22 - سيدي بلعباس",
+    "stream": "تقني رياضي (هندسة كهربائية)",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ibrahim",
+    "level": 14,
+    "totalXp": 12450,
+    "nextLevelXp": 15000,
+    "streakDays": 12,
+    "dailyTargetHours": 4,
+    "joinedDate": "نوفمبر 2025"
+  },
+  "bacCountdown": {
+    "daysLeft": 309,
+    "examYear": "2026"
+  },
+  "progress": {
+    "overallPercentage": 72,
+    "completedTopics": 216,
+    "totalTopics": 300,
+    "timeSpentHours": 24.5
+  },
+  "recommendations": [
+    { "id": 1, "type": "cyan", "title": "اختبار الفيزياء", "desc": "الدارة RLC والاهتزازات" },
+    { "id": 2, "type": "green", "title": "رياضيات متقدمة", "desc": "الأعداد المركبة والأشكال المثلثية" },
+    { "id": 3, "type": "purple", "title": "فيديو ملخص", "desc": "ملخص مكثف للعلوم الإسلامية (10 دقائق)" }
+  ],
+  "subjects": [
+    { "id": "math", "name": "الرياضيات", "lessonsCount": 42, "completedPercent": 85, "color": "#4F46E5" },
+    { "id": "physics", "name": "الفيزياء", "lessonsCount": 38, "completedPercent": 64, "color": "#06B6D4" },
+    { "id": "elec", "name": "الهندسة الكهربائية", "lessonsCount": 30, "completedPercent": 78, "color": "#10B981" },
+    { "id": "philo", "name": "الفلسفة", "lessonsCount": 24, "completedPercent": 42, "color": "#8B5CF6" }
+  ],
+  "todayPlan": [
+    { "id": 1, "subject": "الرياضيات - المتتاليات العددية", "time": "09:00 AM - 10:30 AM", "status": "completed" },
+    { "id": 2, "subject": "الفيزياء - ثنائي القطب RC", "time": "11:00 AM - 12:30 PM", "status": "active" },
+    { "id": 3, "subject": "اللغة الإنجليزية - Grammar", "time": "02:00 PM - 03:30 PM", "status": "pending" }
+  ],
+  "achievements": [
+    { "id": 1, "title": "بطل الالتزام", "desc": "دراسة 7 أيام متتالية", "icon": "🔥", "unlocked": true },
+    { "id": 2, "title": "عبقري الرياضيات", "desc": "إكمال وحدة الدوال الأصلية", "icon": "📐", "unlocked": true },
+    { "id": 3, "title": "فارس البكالوريا", "desc": "الوصول للمستوى 15", "icon": "🏆", "unlocked": false }
+  ]
+}
